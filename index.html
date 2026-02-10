@@ -1,20 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OASIS & CLAY | Artefacts of the Old World</title>
-    <meta name="description" content="A curated quarterly collection of hand-carved heritage, sourced directly from the last masters of the Silk Road." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&display=swap');
+        body { font-family: 'Cormorant Garamond', serif; background-color: #f5f2ed; }
+        .video-overlay { background: rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body class="overflow-hidden">
+    <div class="absolute inset-0 z-0">
+        <video autoplay muted loop playsinline class="w-full h-full object-cover">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-potter-forming-a-clay-bowl-on-a-42867-large.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 video-overlay"></div>
+    </div>
 
-    <!-- Google Fonts: Cormorant Garamond for elegance, Inter for modern minimalism -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
-
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-  </head>
-  <body class="bg-oasis-paper">
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+    <div class="relative z-10 flex flex-col items-center justify-center h-screen text-center text-white px-4">
+        <h1 class="text-5xl md:text-7xl mb-4 tracking-widest uppercase">Oasis & Clay</h1>
+        <p class="text-xl md:text-2xl italic mb-8 max-w-2xl font-light">
+            "Directly from the last masters of Kashgar. A curated collection of hand-carved heritage."
+        </p>
+        <button class="border border-white px-10 py-3 hover:bg-white hover:text-black transition-all duration-500 tracking-widest uppercase text-sm">
+            Coming Soon | Feb 2026
+        </button>
+    </div>
+</body>
 </html>
