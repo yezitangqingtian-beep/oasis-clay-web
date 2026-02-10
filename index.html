@@ -12,12 +12,30 @@
     </style>
 </head>
 <body class="overflow-hidden">
-    <div class="absolute inset-0 z-0">
-        <video autoplay muted loop playsinline class="w-full h-full object-cover">
-            <source src="https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-potter-forming-a-clay-bowl-on-a-42867-large.mp4" type="video/mp4">
-        </video>
-        <div class="absolute inset-0 video-overlay"></div>
-    </div>
+    <div class="absolute inset-0 z-0 bg-black">
+    <video 
+        id="bgVideo"
+        autoplay 
+        muted 
+        loop 
+        playsinline 
+        preload="auto"
+        class="w-full h-full object-cover opacity-60">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-potter-forming-a-clay-bowl-on-a-42867-large.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="absolute inset-0 video-overlay"></div>
+</div>
+
+<script>
+    // 强制触发播放脚本，防止部分浏览器拦截自动播放
+    window.addEventListener('load', function() {
+        var video = document.getElementById('bgVideo');
+        video.play().catch(function(error) {
+            console.log("Video autoplay was prevented, but we are ready.");
+        });
+    });
+</script>
 
     <nav class="relative z-20 flex justify-between items-center px-8 py-6 text-white uppercase tracking-[0.2em] text-[10px]">
         <div class="font-bold">Oasis & Clay</div>
