@@ -7,8 +7,8 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&display=swap');
-        body { font-family: 'Cormorant Garamond', serif; background-color: #f5f2ed; }
-        .video-overlay { background: rgba(0,0,0,0.3); }
+        body { font-family: 'Cormorant Garamond', serif; background-color: #1a1a1a; }
+        .video-overlay { background: rgba(0,0,0,0.4); }
     </style>
 </head>
 <body class="overflow-hidden">
@@ -19,14 +19,16 @@
         <div class="absolute inset-0 video-overlay"></div>
     </div>
 
-    <div class="relative z-10 flex flex-col items-center justify-center h-screen text-center text-white px-4">
-        <h1 class="text-5xl md:text-7xl mb-4 tracking-widest uppercase">Oasis & Clay</h1>
-        <p class="text-xl md:text-2xl italic mb-8 max-w-2xl font-light">
+    <div class="relative z-10 flex flex-col items-center justify-center h-screen text-center text-white px-6">
+        <h1 class="text-6xl md:text-8xl mb-4 tracking-[0.2em] uppercase font-light">Oasis & Clay</h1>
+        <p class="text-lg md:text-2xl italic mb-10 max-w-2xl font-extralight tracking-wide">
             "Directly from the last masters of Kashgar. A curated collection of hand-carved heritage."
         </p>
-        <button class="border border-white px-10 py-3 hover:bg-white hover:text-black transition-all duration-500 tracking-widest uppercase text-sm">
-            Coming Soon | Feb 2026
-        </button>
+        <div class="flex flex-col items-center gap-4">
+            <button class="border border-white/60 px-12 py-4 hover:bg-white hover:text-black transition-all duration-700 tracking-[0.3em] uppercase text-xs backdrop-blur-sm">
+                Coming Soon | Feb 2026
+            </button>
+        </div>
     </div>
 </body>
 </html>
